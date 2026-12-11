@@ -1,0 +1,2 @@
+{
+  "Dependencies": null,"Name":"GaiMingDan","DisplayName":"神道丹药：红尘丹&神威丹","GameVersion":0.9709,"Version":1.0,"Desc":"[作者]\r\n    llccrrr\r\n[简介]\r\n添加两种可供神道修行者使用的丹药，该丹药不会产生抗药性，原料仅为灵石，需要20级炼丹技能才能炼制。\n\n红尘丹：以尘世间的情绪感召服用者，能够降低神性\n\n神威丹：以神明的威能感召服用者，能够提高神性","Author":"流程如","UIPackage":null,"ID":"1948958636","Flag":743602509,"Tags":["Elixir","Item","Usability","ExcludeRealmsHeaven"],"IncreasedDesc":"","IsInsideCreat":false,"Previews":[]}

@@ -1,0 +1,17 @@
+<!--丹炉丹方：需求等级、成功率、产量数量-->
+<DanFormulas><List>
+	<Dan Name="Dan_Hongchen_Gai">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Hongchen_Gai</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<Dan Name="Dan_Shenwei_Gai">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Shenwei_Gai</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+</List></DanFormulas>

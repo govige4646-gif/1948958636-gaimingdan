@@ -1,0 +1,22 @@
+<ModifierDefs><List>
+	<Modifier Name="Dan_Hongchen_Gai" Type="Normal">
+		<DisplayName>红尘丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="GodPractice_GodPowerAddV" AddV="-5"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="Dan_Shenwei_Gai" Type="Normal">
+		<DisplayName>神威丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="GodPractice_GodPowerAddV" AddV="5"/>
+		</Properties>
+	</Modifier> 
+</List></ModifierDefs>
